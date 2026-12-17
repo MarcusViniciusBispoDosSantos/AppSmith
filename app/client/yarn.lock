@@ -3030,7 +3030,7 @@ __metadata:
     "@storybook/test-runner": ^0.19.1
     "@storybook/theming": 8.2.7
     "@vitejs/plugin-react": ^4.3.1
-    chromatic: ^11.3.0
+    chromatic: ^18.19.1
     glob: ^11.0.0
     storybook: 8.2.7
     vite: ^6.2.7
@@ -15756,7 +15756,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:^11.3.0, chromatic@npm:^11.4.0":
+"chromatic@npm:^11.4.0":
   version: 11.5.6
   resolution: "chromatic@npm:11.5.6"
   peerDependencies:
@@ -15772,6 +15772,35 @@ __metadata:
     chromatic: dist/bin.js
     chromatic-cli: dist/bin.js
   checksum: 968ff879301f963e25bed6f7be1f796dee90b06bbc1824004c97aa83dd83a959d39c4639e04e6cd947e5d4bcf0ab09d5908d0960dfb7b5f9483541f222a787ab
+  languageName: node
+  linkType: hard
+
+"chromatic@npm:^18.19.1":
+  version: 18.19.1
+  resolution: "chromatic@npm:18.19.1"
+  dependencies:
+    semver: ^7.3.5
+  peerDependencies:
+    "@chromatic-com/cypress": ^0.*.* || ^1.0.0
+    "@chromatic-com/playwright": ^0.*.* || ^1.0.0
+    "@chromatic-com/vitest": ^0.*.* || ^1.0.0
+  dependenciesMeta:
+    "@sentry/cli":
+      built: true
+    esbuild:
+      built: true
+  peerDependenciesMeta:
+    "@chromatic-com/cypress":
+      optional: true
+    "@chromatic-com/playwright":
+      optional: true
+    "@chromatic-com/vitest":
+      optional: true
+  bin:
+    chroma: dist/bin.cjs
+    chromatic: dist/bin.cjs
+    chromatic-cli: dist/bin.cjs
+  checksum: a109629a52e87f1a9fe8bc49e5bf016212d4e10a10a0258b27397fe8af938d9c9a218b690f03372c8d352cc3bf398fa13c6c8c6b218da0232b9fe13470061b52
   languageName: node
   linkType: hard
 
